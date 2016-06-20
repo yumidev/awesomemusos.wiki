@@ -1,6 +1,6 @@
 # Ideas about what we could build
 This page outlines the different scenarios which we have been thinking about
-Scenario 1 – someone wants to just play music on the website – 
+## Scenario 1 – someone wants to just play music on the website – 
 1.	Anyone can go the website and play the music. 
 Scenario 2 – person wants to create a project with multiple tracks
 2.	If they want to save the music or collaborate with others, need to create an account. 
